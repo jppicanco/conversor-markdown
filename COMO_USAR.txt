@@ -1,0 +1,82 @@
+============================================================
+  Conversor para Markdown — Instruções de Uso
+============================================================
+
+SOBRE O PROGRAMA
+-----------------------------------------------
+Este programa converte documentos de vários formatos para
+Markdown (.md), formato otimizado para uso com IAs como Claude.
+
+Formatos suportados:
+  - PDF         (extração de texto via PyMuPDF)
+  - Word        (.docx, .doc)
+  - Excel       (.xlsx, .xls)
+  - PowerPoint  (.pptx)
+  - HTML        (.html, .htm)
+  - CSV, JSON, XML
+  - EPub, ZIP
+
+O arquivo original "pdf_para_txt.py" continua disponível
+caso prefira gerar TXT simples apenas de PDFs.
+
+
+PASSO 1 - INSTALAR PYTHON (se ainda não tiver)
+-----------------------------------------------
+1. Acesse: https://www.python.org/downloads/
+2. Clique no botão "Download Python 3.x.x"
+3. IMPORTANTE: Na instalação, marque:
+   [x] "Add Python to PATH"
+4. Clique em "Install Now"
+
+
+PASSO 2 - USAR O PROGRAMA
+-----------------------------------------------
+1. Dê duplo clique em "conversor_markdown.py"
+   (ou clique com botão direito > Abrir com > Python)
+
+2. Na primeira execução, o programa instala as bibliotecas
+   necessárias automaticamente (pymupdf e markitdown).
+   Isso pode demorar 1-2 minutos. Aguarde.
+
+3. Clique em "Adicionar Arquivos" e selecione os documentos
+   (pode misturar tipos diferentes)
+
+4. Use "▲ Subir" e "▼ Descer" para ordenar os documentos
+
+5. Escolha o tipo de separador entre os documentos:
+   - Título Markdown (## nome): melhor para navegação
+   - Linha horizontal (---): mais visual
+   - Apenas nome do arquivo: mais compacto
+
+6. Clique em "Converter para Markdown"
+
+7. Escolha onde salvar o arquivo .md e pronto!
+
+
+DICAS PARA USO COM IA (CLAUDE, GPT, ETC.)
+-----------------------------------------------
+- Anexe o .md gerado diretamente na conversa
+- Markdown é mais eficiente em tokens que PDF ou TXT puro
+  porque preserva estrutura (títulos, tabelas, listas)
+- Para máxima eficiência, use o separador "## nome"
+- PDFs escaneados (imagem pura) podem não ter texto —
+  o programa avisará quais falharam ao converter
+
+
+SOLUÇÃO DE PROBLEMAS
+-----------------------------------------------
+- "Python não é reconhecido": Reinstale marcando "Add to PATH"
+
+- Biblioteca não instalou automaticamente: Abra o CMD e execute:
+    pip install pymupdf
+    pip install markitdown[all]
+
+- PDF sem texto (escaneado): O programa extrai o texto da
+  camada digital do PDF. PDFs 100% imagem requerem OCR
+  externo (ex: Adobe Acrobat, Google Drive, etc.)
+
+- Arquivo Word/Excel com erro: Verifique se o arquivo não
+  está aberto em outro programa (Word, Excel)
+
+- ZIP: O programa converte o conteúdo textual dos arquivos
+  dentro do ZIP, não o arquivo compactado em si

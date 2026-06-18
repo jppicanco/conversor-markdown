@@ -1,0 +1,15 @@
+# Build / distribuição — o executável é grande e gerado, não versionar
+dist/
+build/
+*.spec
+
+# Logs de build
+*.log
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Configuração local do Claude Code (não publicar)
+.claude/settings.local.json
